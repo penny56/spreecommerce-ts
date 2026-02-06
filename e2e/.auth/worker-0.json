@@ -1,0 +1,15 @@
+{
+  "cookies": [
+    {
+      "name": "_vendo_session",
+      "value": "q3k7t57RaJ0ueldwHu0rBfqDpjSmfo4UyBsz12tv32xvU%2Fug%2Bz1ruNtAx69BX0GliBlLlg0x%2FBMTSHHTkKgn7ZuOKCS7E8wJRQz8oL6Gip3h4b5o9UQ2dp4ClxhPgRyd9aZocCTGsK9rk3FLrIBZ2n9latyJ9wgjFVnZCCfc%2BJl310Ae8H692xyWP6%2F8%2BFwvZsUsPmw%2BHVVzHd3DvfmlymqP16ZZtiE9NcdlgAoSkMDKj00xXev4Qu4X848DA7zGxNyY5pNVwQsBZcUriaa0LUV3tM%2FlujzT1MOzA94e93wpsiuj08u8%2FUdAXtJH1kX%2FFXAAxYSr39pMsHofAjlDynGW2k%2BMk8r1YjT1rXch4wC7hQn4e%2FwSxj0j0ttEyQPuvOKDCGrj5DC7xCIxnoIyNlRAxGx1gVQNQFaS0xd9WqD5drpuhTom9vqStmYAUcKz%2BShBU95L--gcKs2bExeuDEdBYS--7K8Hyca4aDk3%2FsNojJe8tg%3D%3D",
+      "domain": ".spreecommerce.org",
+      "path": "/",
+      "expires": -1,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": []
+}
